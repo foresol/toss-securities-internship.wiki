@@ -87,9 +87,9 @@ claude.md 규칙:
 - [ ] 첫 커밋 생성
   - 메시지: 프로젝트 초기화
   - [ ] `[ISSUE-1]` prefix 정상 적용 확인
-- [ ] 첫 push
+- [ ] push
 - [ ] PR 생성
-- [ ] merge
+- [ ] @foresol 리뷰어 지정
 
 ---
 
@@ -102,6 +102,6 @@ claude.md 규칙:
 
 ### 페이지 구조
 
-- [ ] 공통 페이지 생성 (최상위)
-- [ ] 헤더 페이지 생성 (공통 페이지 내부)
+- [ ] 📦 공통 페이지 생성 (최상위)
+- [ ] 🧩 헤더 페이지 생성 (공통 페이지 내부)
   - [ ] [https://toss-securities-clone.atlassian.net/wiki/external/NjlmYWE0MWNjODZiNDYzOWExNjZmNWNlYWFiYWJkNGY](https://toss-securities-clone.atlassian.net/wiki/external/NjlmYWE0MWNjODZiNDYzOWExNjZmNWNlYWFiYWJkNGY)
