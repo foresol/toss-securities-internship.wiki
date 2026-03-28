@@ -1,5 +1,6 @@
+> 환경세팅 및 개발 워크 플로우 익히기
+
 # 0. 프로젝트 세팅
-> 환경세팅
 
 ## 0-1. GitHub 레포 생성
 
@@ -8,6 +9,7 @@
   - `main` 보호
   - PR로만 머지
 - [ ] [프로젝트 초기화 issue 생성](https://github.com/foresol/toss-securities-internship/issues/1)
+- [ ] Project 보드에 이슈 `In Progress` 로 옮기기
 
 ---
 
@@ -91,6 +93,7 @@ claude.md 규칙:
 - [ ] push
 - [ ] PR 생성
 - [ ] @foresol 리뷰어 지정
+- [ ] Project 보드에 이슈 `Review` 로 옮기기
 
 ---
 
