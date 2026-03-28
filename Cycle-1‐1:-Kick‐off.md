@@ -9,6 +9,7 @@
   - `main` 보호
   - PR로만 머지
 - [ ] [프로젝트 초기화 issue 생성](https://github.com/foresol/toss-securities-internship/issues/1)
+  - 이슈는 생성해두었습니다. 내용은 민서님이 채워주세요!
 - [ ] Project 보드에 이슈 `In Progress` 로 옮기기
 
 ---
