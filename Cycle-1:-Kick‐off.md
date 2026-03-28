@@ -6,7 +6,7 @@
 - [ ] 기본 브랜치 전략 설정
   - `main` 보호
   - PR로만 머지
-- [ ] 프로젝트 초기화 issue 생성
+- [ ] [프로젝트 초기화 issue 생성](https://github.com/foresol/toss-securities-internship/issues/1)
 
 ---
 
