@@ -2,7 +2,7 @@
 
 ## 1. GitHub 레포 생성
 
-- [ ] `toss-securities-clone` 레포 생성 (public)
+- [ ] `toss-securities-internship` 레포 생성 (public)
 - [ ] 기본 브랜치 전략 설정
   - `main` 보호
   - PR로만 머지
