@@ -2,7 +2,7 @@
 
 PR이나 이슈에서 `@claude`를 멘션하면 AI가 자동으로 코드 리뷰, 구현, Q&A를 처리해주는 GitHub Action이 존재합니다.
 
-이번 사이클에서는 [`anthropics/claude-code-action`]([https://github.com/anthropics/claude-code-action)을](https://github.com/anthropics/claude-code-action)%EC%9D%84) 실제 프로젝트 레포에 설치하고 동작까지 확인합니다.
+이번 사이클에서는 [`anthropics/claude-code-action`](https://github.com/anthropics/claude-code-action) 실제 프로젝트 레포에 설치하고 동작까지 확인합니다.
 
 ## 미션
 
